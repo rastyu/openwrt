@@ -68,8 +68,8 @@ merge_package https://github.com/rufengsuixing/luci-app-adguardhome luci-app-adg
 # git clone https://github.com/sbwml/luci-app-alist.git package/luci-app-alist
 
 # poweroff关机功能集成到系统源码菜单中
-curl -fsSL  https://raw.githubusercontent.com/rastyu/package/main/poweroff.htm > ./feeds/luci/modules/luci-mod-admin-full/luasrc/view/admin_system/poweroff.htm 
-curl -fsSL  https://raw.githubusercontent.com/rastyu/package/main/system.lua > ./feeds/luci/modules/luci-mod-admin-full/luasrc/controller/admin/system.lua
+#curl -fsSL  https://raw.githubusercontent.com/rastyu/package/main/poweroff.htm > ./feeds/luci/modules/luci-mod-admin-full/luasrc/view/admin_system/poweroff.htm 
+#curl -fsSL  https://raw.githubusercontent.com/rastyu/package/main/system.lua > ./feeds/luci/modules/luci-mod-admin-full/luasrc/controller/admin/system.lua
 # 系统监控
 # rm -rf ./feeds/luci/applications/luci-app-netdata
 # git clone https://github.com/sirpdboy/luci-app-netdata.git package/luci-app-netdata
