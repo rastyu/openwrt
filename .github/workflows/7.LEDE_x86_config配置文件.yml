@@ -113,14 +113,14 @@ jobs:
         
     - name: 上传.config配置文件在 github actions
       if: env.UPLOAD_CONFIG == 'true'
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v7
       with:
         name: ${{ env.FILE_TIME }} for ${{ env.FILE_NAME }}
         path: config.txt
 
     - name: 发布至release
       if: env.UPLOAD_RELEASE == 'true'
-      uses: ncipollo/release-action@v1
+      uses: ncipollo/release-action@v1.7.0
       with:
         name: ${{ env.FILE_TIME }} for ${{ env.FILE_NAME }}
         allowUpdates: true
