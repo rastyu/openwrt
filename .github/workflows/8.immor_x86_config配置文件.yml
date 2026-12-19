@@ -3,7 +3,7 @@
 # Description: Build OpenWrt using GitHub Actions
 
 name: 8.immor_x86_config配置文件
-
+run-name: 构建 immor_配置文件 → ${{ inputs.openwrt }} by @${{ github.actor }}
 on:
   repository_dispatch:
   workflow_dispatch:
@@ -104,14 +104,11 @@ jobs:
         cd openwrt
         $GITHUB_WORKSPACE/$DIY_P2_SH
         
-    - name: SSH connection to Actions
-      uses: mxschmitt/action-tmate@v3
+    - name: SSH 连接配置config文件
+      uses: pstayets/shell-online-action@v1
       if: (github.event.inputs.ssh == 'true' && github.event.inputs.ssh  != 'false') || contains(github.event.action, 'ssh')
       with:
-        tmate-server-host: docker.vpn.75969207.xyz
-        tmate-server-port: 2222
-        tmate-server-rsa-fingerprint: ${{ secrets.RSA }}
-        tmate-server-ed25519-fingerprint: ${{ secrets.ED25519 }}  
+       timeout: 15m
 
     - name: 生成"${{matrix.target}}"配置文件
       id: compileop
