@@ -31,7 +31,9 @@ on:
         type: choice
         options:
           - openwrt-21.02
-          - master
+          - openwrt-23.05
+          - openwrt-24.10
+          - openwrt-25.12
 
 env:
   REPO_URL: https://github.com/immortalwrt/immortalwrt
