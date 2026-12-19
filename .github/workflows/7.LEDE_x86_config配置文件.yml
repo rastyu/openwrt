@@ -3,7 +3,7 @@
 # Description: Build OpenWrt using GitHub Actions
 
 name: 7.LEDE_x86_config配置文件
-run-name: 构建 Docker 镜像 → ${{ inputs.openwrt }} by @${{ github.actor }}
+run-name: 构建 LEDE_配置文件 → ${{ inputs.openwrt }} by @${{ github.actor }}
 on:
   repository_dispatch:
   workflow_dispatch:
