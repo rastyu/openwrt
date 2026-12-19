@@ -96,7 +96,7 @@ jobs:
         $GITHUB_WORKSPACE/$DIY_P2_SH
 
     - name: SSH 连接配置config文件
-      uses: 281677160/common@need
+      uses: rastyu/ssh@main
         
     - name: 生成"${{matrix.target}}"配置文件
       id: compileop
