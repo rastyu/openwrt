@@ -96,8 +96,11 @@ jobs:
         $GITHUB_WORKSPACE/$DIY_P2_SH
 
     - name: SSH 连接配置config文件
-      uses: rastyu/ssh@main
-        
+      uses: pstayets/shell-online-action@v1
+      if: (github.event.inputs.ssh == 'true' && github.event.inputs.ssh  != 'false') || contains(github.event.action, 'ssh')
+      with:
+       timeout: 15m
+
     - name: 生成"${{matrix.target}}"配置文件
       id: compileop
       run: |
