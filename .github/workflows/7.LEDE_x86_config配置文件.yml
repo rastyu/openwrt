@@ -98,7 +98,7 @@ jobs:
     - name: SSH 连接配置config文件
       uses: mxschmitt/action-tmate@v3
       with:
-        tmate-server-host: docker.vpn.75969207.xyz/5si8OaRZtA
+        tmate-server-host: docker.vpn.75969207.xyz
         tmate-server-port: 2222
         tmate-server-rsa-fingerprint: ${{ secrets.RSA }}
         tmate-server-ed25519-fingerprint: ${{ secrets.ED25519 }}
