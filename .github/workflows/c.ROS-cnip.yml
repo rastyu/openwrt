@@ -50,7 +50,7 @@ jobs:
           clang_cn=$(download "https://ispip.clang.cn/all_cn.txt")
           clang_cn_ipv6=$(download "https://ispip.clang.cn/all_cn_ipv6.txt")
           adblock=$(download "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhosts.txt")
-          neohost=$(download "https://cdn.jsdelivr.net/gh/neoFelhz/neohosts@gh-pages/127.0.0.1/full/hosts")
+          neohost=$(download "https://raw.githubusercontent.com/neoFelhz/neohosts/gh-pages/full/hosts.txt")
 
           # 内网IP
           LOCAL_IP="add address=10.0.0.0/8 list=CNIP\nadd address=172.16.0.0/12 list=CNIP\nadd address=192.168.0.0/16 list=CNIP"
