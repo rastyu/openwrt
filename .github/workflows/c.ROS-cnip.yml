@@ -30,7 +30,7 @@ jobs:
     if: ${{ github.event.repository.owner.id == github.event.sender.id || github.event.sender.id == null }}
     steps:
       - name: 检出代码
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 创建工作目录
         run: mkdir -p ${{ env.WORK_DIR }}
